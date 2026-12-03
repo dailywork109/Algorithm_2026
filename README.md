@@ -54,3 +54,9 @@
 
 [BFS and DFS for a graph](./homework/BFS_and_DFS_for_a_graph.pde)
 !![Alt homework66](./homework/BFS_and_DFS_for_a_graph.png)
+
+
+### Homework7
+
+[Minimum Spanning Tree](./homework/Minimum_Spanning_Tree.pde)
+!![Alt homework77](./homework/Minimum_Spanning_Tree.png)
