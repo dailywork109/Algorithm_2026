@@ -46,8 +46,8 @@
 
 ### Homework5
 
-[Pebble Placement Problem](./homework/)
-![Alt homework55](./homework/)
+[Pebble Placement Problem](./homework/Pebble_Placement_Problem.pde)
+![Alt homework55](./homework/Pebble_Placement_Problem.png)
 
 
 ### Homework6
